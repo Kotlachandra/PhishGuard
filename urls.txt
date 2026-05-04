@@ -1,0 +1,5 @@
+https://www.microsoft.com/security
+http://secure-login-paypal.example.com/verify?account=limited
+https://192.168.1.20/billing/update
+https://accounts.google.com/signin
+https://support.apple.com

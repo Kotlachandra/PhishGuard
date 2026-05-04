@@ -1,0 +1,16 @@
+[project]
+name = "phishguard"
+version = "1.0.0"
+description = "Explainable phishing risk analyzer for URLs and raw email messages."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+phishguard = "phishguard.__main__:main"
+
+[tool.setuptools]
+packages = ["phishguard"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

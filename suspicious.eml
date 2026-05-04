@@ -1,0 +1,14 @@
+From: PayPal Security <security@paypal-alerts.example>
+Reply-To: Support Desk <helpdesk@temporary-login.xyz>
+To: user@example.com
+Subject: Urgent: Your account has been limited
+Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=paypal-alerts.example; dkim=fail; dmarc=fail
+Content-Type: text/plain; charset=utf-8
+
+Dear customer,
+
+Your account has been locked and requires immediate verification.
+Please confirm your billing information here:
+http://secure-login-paypal.example.com/verify?account=limited&redirect=https%3A%2F%2Fpaypal.com
+
+Failure to act may permanently suspend your account.

@@ -1,0 +1,10 @@
+From: GitHub <noreply@github.com>
+To: user@example.com
+Subject: Your GitHub security digest
+Authentication-Results: mx.example.com; spf=pass smtp.mailfrom=github.com; dkim=pass; dmarc=pass
+Content-Type: text/plain; charset=utf-8
+
+Here is your weekly security digest.
+
+Review your account security settings:
+https://github.com/settings/security
